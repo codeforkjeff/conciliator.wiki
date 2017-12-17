@@ -1,6 +1,6 @@
 # conciliator (formerly refine_viaf) out in the world
 
-Digital Collections Working Group of the Content Creation & Dissemination Team. (2017, May 15). [Using OpenRefine for Metadata Enrichment](https://www.orbiscascade.org/using-openrefine-for-metadata-enrichment)
+Digital Collections Working Group of the Content Creation & Dissemination Team, Orbis Cascade Alliance. (2017, May 15). [Using OpenRefine for Metadata Enrichment](https://www.orbiscascade.org/using-openrefine-for-metadata-enrichment)
 
 Tay, Aaron. (2017, March 12). [OpenRefine, & reconciliation services - learning the ropes [Web log post].](https://musingsaboutlibrarianship.blogspot.com/2017/03/openrefine-reconciliation-services.html)
 
