@@ -3,9 +3,9 @@
 
 Digital Collections Working Group of the Content Creation & Dissemination Team, Orbis Cascade Alliance. "Using OpenRefine for Metadata Enrichment." May 15, 2017. https://www.orbiscascade.org/using-openrefine-for-metadata-enrichment
 
-Tay, Aaron. "OpenRefine, & reconciliation services - learning the ropes". _Musings about librarianship_, March 12, 2017. https://musingsaboutlibrarianship.blogspot.com/2017/03/openrefine-reconciliation-services.html
+Tay, Aaron. "OpenRefine, & reconciliation services - learning the ropes". _Musings about librarianship_. March 12, 2017. https://musingsaboutlibrarianship.blogspot.com/2017/03/openrefine-reconciliation-services.html
 
-Saint-Raymond, Lea and Antoine Courtin. ["Enriching and Cutting: How to Visualize Networks Thanks to Linked Open Data Platforms."](https://www.academia.edu/35360778/_Enriching_and_Cutting_How_to_Visualize_Networks_Thanks_to_Linked_Open_Data_Platforms_Artl_at_s_Bulletin_6_no._3_2017_) Artl@s Bulletin 6, no. 3 (2017): Article 7.
+Saint-Raymond, Lea and Antoine Courtin. "Enriching and Cutting: How to Visualize Networks Thanks to Linked Open Data Platforms." Artl@s Bulletin 6, no. 3 (2017): Article 7. https://www.academia.edu/35360778/_Enriching_and_Cutting_How_to_Visualize_Networks_Thanks_to_Linked_Open_Data_Platforms_Artl_at_s_Bulletin_6_no._3_2017_
 
 Ota, Allyson. "Reconciling Smithsonian Library data with VIAF." Smithsonian Library. August 9, 2016. http://allysonota.weebly.com/uploads/5/7/9/6/57968819/ota_viaf.pdf 
 
