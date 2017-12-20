@@ -17,6 +17,8 @@ Morgan, Eric Lease. "Achieving perfection." _Infomotions Mini-Musings_. June 3, 
 
 Morgan, Eric Lease. "VIAF Finder." _Infomotions Mini-Musings_. May 27, 2016. http://infomotions.com/blog/2016/05/viaf-finder/
 
+Vaughn, Jennifer L. "It can't be worse than the Rigler Deutsch Index (Transforming historic sound recording metadata at Syracuse's Belfer Audio Archive)." Presentation, Music OCLC Users Group, Cincinnati, OH, March 1, 2016. http://musicoclcusers.org/wp-content/uploads/2016MOUG_Vaughn.pdf
+
 Williams, Elliot D. "Controlling all the names with OpenRefine." Personal website. February 29, 2016. http://www.elliotdwilliams.com/controlling-all-the-names/
 
 Gutiérrez De la Torre, S. "New Maps for the Lettered City: a Data Visualization Exploration of 19th Century Salons in Mexico." In _Digital Humanities 2016: Conference Abstracts_, 537-542. Kraków: Jagiellonian University & Pedagogical University, 2016. http://dh2016.adho.org/abstracts/169
