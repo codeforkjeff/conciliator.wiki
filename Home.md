@@ -1,25 +1,28 @@
+
 # conciliator (formerly refine_viaf) out in the world
 
-Digital Collections Working Group of the Content Creation & Dissemination Team, Orbis Cascade Alliance. (2017, May 15). [Using OpenRefine for Metadata Enrichment](https://www.orbiscascade.org/using-openrefine-for-metadata-enrichment)
+Digital Collections Working Group of the Content Creation & Dissemination Team, Orbis Cascade Alliance. "Using OpenRefine for Metadata Enrichment." May 15, 2017. https://www.orbiscascade.org/using-openrefine-for-metadata-enrichment
 
-Tay, Aaron. (2017, March 12). [OpenRefine, & reconciliation services - learning the ropes [Web log post].](https://musingsaboutlibrarianship.blogspot.com/2017/03/openrefine-reconciliation-services.html)
+Tay, Aaron. "OpenRefine, & reconciliation services - learning the ropes". _Musings about librarianship_, March 12, 2017. https://musingsaboutlibrarianship.blogspot.com/2017/03/openrefine-reconciliation-services.html
 
-Ota, Allyson. (2016, August 9). [Reconciling Smithsonian Library data with VIAF.](http://allysonota.weebly.com/uploads/5/7/9/6/57968819/ota_viaf.pdf)
+Saint-Raymond, Lea and Antoine Courtin. ["Enriching and Cutting: How to Visualize Networks Thanks to Linked Open Data Platforms."](https://www.academia.edu/35360778/_Enriching_and_Cutting_How_to_Visualize_Networks_Thanks_to_Linked_Open_Data_Platforms_Artl_at_s_Bulletin_6_no._3_2017_) Artl@s Bulletin 6, no. 3 (2017): Article 7.
 
-Library Carpentry. (2016, June). [Advanced OpenRefine functions.](https://data-lessons.github.io/library-openrefine/05-advance-functions/) In [OpenRefine Lessons for Librarians](http://data-lessons.github.io/library-openrefine/).
+Ota, Allyson. "Reconciling Smithsonian Library data with VIAF." Smithsonian Library. August 9, 2016. http://allysonota.weebly.com/uploads/5/7/9/6/57968819/ota_viaf.pdf 
 
-Courtin, A., Mounier, P., & da Silva, A. (2016, June 9). [OpenRefine: traitement de données en masse [slides].](http://fr.slideshare.net/invisu/openrefine-traitement-de-donnes-en-masse) Workshop at Ateliers Les TIC et l'Art, Institut national d'histoire de l'art.
+Library Carpentry. "Advanced OpenRefine functions." In _OpenRefine Lessons for Librarians_. June 2016. https://data-lessons.github.io/library-openrefine/05-advance-functions/
 
-Morgan, E. L. (2016, June 3). [Achieving perfection [Web log post].](http://infomotions.com/blog/2016/06/levenshtein/)
+Courtin, A., Pierre Mounier, and Antonio Mendes da Silva. "OpenRefine: traitement de données en masse." Workshop, Ateliers Les TIC et l'Art, Institut national d'histoire de l'art. June 9, 2016. http://fr.slideshare.net/invisu/openrefine-traitement-de-donnes-en-masse
 
-Morgan, E. L. (2016, May 27). [VIAF Finder [Web log post].](http://infomotions.com/blog/2016/05/viaf-finder/)
+Morgan, Eric Lease. "Achieving perfection." _Infomotions Mini-Musings_. June 3, 2016. http://infomotions.com/blog/2016/06/levenshtein/
 
-Williams, E. (2016, February 29). [Controlling all the names with OpenRefine [Web log post].](http://www.elliotdwilliams.com/controlling-all-the-names/)
+Morgan, Eric Lease. "VIAF Finder." _Infomotions Mini-Musings_. May 27, 2016. http://infomotions.com/blog/2016/05/viaf-finder/
 
-Gutiérrez De la Torre, S. (2016). [New Maps for the Lettered City: a Data Visualization Exploration of 19th Century Salons in Mexico](http://dh2016.adho.org/abstracts/169). In Digital Humanities 2016: Conference Abstracts. Jagiellonian University & Pedagogical University, Kraków, pp. 537-542.
+Williams, Elliot D. "Controlling all the names with OpenRefine." Personal website. February 29, 2016. http://www.elliotdwilliams.com/controlling-all-the-names/
 
-Harlow, C. (2015, October 15). [Data Munging Tools in Preparation for RDF: Catmandu and LODRefine](http://journal.code4lib.org/articles/11013). Code4Lib Journal, 30.
+Gutiérrez De la Torre, S. "New Maps for the Lettered City: a Data Visualization Exploration of 19th Century Salons in Mexico." In _Digital Humanities 2016: Conference Abstracts_, 537-542. Kraków: Jagiellonian University & Pedagogical University, 2016. http://dh2016.adho.org/abstracts/169
 
-Senan, Kiryakos. (2015, August 31). [Model for Aggregating Manga Metadata Across Institutions: Improving the Granularity of Manga Bibliographic Data on the Semantic Web (Thesis)](http://hdl.handle.net/2241/00143677). Retrieved from University of Tsukuba Repository. (No. 34317)
+Harlow, Christina. "Data Munging Tools in Preparation for RDF: Catmandu and LODRefine" _Code4Lib Journal_, no. 30 (2015, October 15). http://journal.code4lib.org/articles/11013
 
-jean_bauer. (2015, July 14). [VIAF resolver for OpenRefine refine.codefork.com = Best. Metadata Day. Ever.](https://twitter.com/jean_bauer/status/620963773520707584)
+Senan, Kiryakos. "Model for Aggregating Manga Metadata Across Institutions: Improving the Granularity of Manga Bibliographic Data on the Semantic Web." Thesis, University of Tsukuba, 2015. http://hdl.handle.net/2241/00143677
+
+Bauer, Jean. "VIAF resolver for OpenRefine refine.codefork.com = Best. Metadata Day. Ever." Twitter post, July 14, 2015. https://twitter.com/jean_bauer/status/620963773520707584
