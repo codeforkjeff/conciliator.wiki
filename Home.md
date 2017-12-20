@@ -3,6 +3,8 @@
 
 Digital Collections Working Group of the Content Creation & Dissemination Team. "Using OpenRefine for Metadata Enrichment." _Orbis Cascade Alliance_. May 15, 2017. https://www.orbiscascade.org/using-openrefine-for-metadata-enrichment
 
+Seale, Maura. "DPH Internship: Post #4." Personal website. April 22, 2017. https://mauraseale.org/dph-internship/dph-internship-post-4/
+
 Tay, Aaron. "OpenRefine, & reconciliation services - learning the ropes". _Musings about librarianship_. March 12, 2017. https://musingsaboutlibrarianship.blogspot.com/2017/03/openrefine-reconciliation-services.html
 
 Saint-Raymond, Lea and Antoine Courtin. "Enriching and Cutting: How to Visualize Networks Thanks to Linked Open Data Platforms." Artl@s Bulletin 6, no. 3 (2017): Article 7. https://www.academia.edu/35360778/_Enriching_and_Cutting_How_to_Visualize_Networks_Thanks_to_Linked_Open_Data_Platforms_Artl_at_s_Bulletin_6_no._3_2017_
