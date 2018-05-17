@@ -1,6 +1,8 @@
 
 # conciliator (formerly refine_viaf) out in the world
 
+Little, John. "Hands-on: Reconciliation." In _Cleaning Data with OpenRefine_. May 3, 2018. https://libjohn.github.io/openrefine/hands-on-reconciliation.html
+
 Digital Collections Working Group of the Content Creation & Dissemination Team. "Using OpenRefine for Metadata Enrichment." _Orbis Cascade Alliance_. May 15, 2017. https://www.orbiscascade.org/using-openrefine-for-metadata-enrichment
 
 Seale, Maura. "DPH Internship: Post #4." Personal website. April 22, 2017. https://mauraseale.org/dph-internship/dph-internship-post-4/
