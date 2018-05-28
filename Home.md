@@ -1,6 +1,10 @@
 
 # conciliator (formerly refine_viaf) out in the world
 
+Bolam, Michael. "Cleaning and Linking Data with OpenRefine." _Digital Mitford Coding School, University of Pittsburgh Libraries_. May 24, 2018. https://mbolam.github.io/DigMitCS_openrefine/
+
+Hwang, Karen. "Enriching Reconciled Data with OpenRefine." _The Bytegeist Blog_. May 10, 2018. https://medium.com/the-bytegeist-blog/enriching-reconciled-data-with-openrefine-89b885dcadbb
+
 Little, John. "Hands-on: Reconciliation." In _Cleaning Data with OpenRefine_. May 3, 2018. https://libjohn.github.io/openrefine/hands-on-reconciliation.html
 
 Digital Collections Working Group of the Content Creation & Dissemination Team. "Using OpenRefine for Metadata Enrichment." _Orbis Cascade Alliance_. May 15, 2017. https://www.orbiscascade.org/using-openrefine-for-metadata-enrichment
